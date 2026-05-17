@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>慣用句マスター！</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <!-- スタート画面 -->
+        <div id="start-screen" class="screen active">
+            <div class="title-container">
+                <h1>慣用句マスター！</h1>
+                <p>めざせ全問正解！<br>ぜんぶで20問あるよ。</p>
+            </div>
+            <button id="start-btn" class="primary-btn">ゲームスタート</button>
+        </div>
+
+        <!-- プレイ画面 -->
+        <div id="play-screen" class="screen">
+            <div class="progress-bar-container">
+                <div id="progress-bar" class="progress-bar"></div>
+            </div>
+            <div class="question-header">
+                <span id="question-number">第1問</span> / 20問
+            </div>
+            <div class="question-container">
+                <p id="question-text" class="question-text">ここに例文が表示されます。</p>
+            </div>
+            <div id="choices-container" class="choices-container">
+                <!-- 選択肢ボタンがここに入る -->
+            </div>
+        </div>
+
+        <!-- 解説画面 -->
+        <div id="explanation-screen" class="screen">
+            <div id="result-badge" class="result-badge">正解！</div>
+            <div class="explanation-container">
+                <h2 id="idiom-name" class="idiom-name">慣用句</h2>
+                <div class="meaning-box">
+                    <h3>意味：</h3>
+                    <p id="idiom-meaning">ここに意味が表示されます。</p>
+                </div>
+            </div>
+            <button id="next-btn" class="primary-btn">つぎへ</button>
+        </div>
+
+        <!-- リザルト画面 -->
+        <div id="result-screen" class="screen">
+            <h2>けっか発表</h2>
+            <div class="score-container">
+                <span id="score-text" class="score-text">20</span> / 20 問正解！
+            </div>
+            <div id="seal-container" class="seal-container hidden">
+                <div class="seal">
+                    <span class="seal-text">よくできました！<br>✨特製シール✨</span>
+                </div>
+                <p class="seal-message">すごい！ぜんもんせいかいだよ！</p>
+            </div>
+            <div id="normal-result-message" class="normal-result-message">
+                <p>あともうすこし！全問正解めざしてがんばろう！</p>
+            </div>
+            <button id="restart-btn" class="primary-btn">もういちど遊ぶ</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
